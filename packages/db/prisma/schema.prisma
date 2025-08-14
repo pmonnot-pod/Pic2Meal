@@ -1,0 +1,90 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String?
+  createdAt    DateTime @default(now())
+  lastLoginAt  DateTime?
+
+  cookTimeCapMin  Int   @default(30)
+  servings        Int   @default(4)
+  diet            String  @default("[]")
+  allergensBlocked String @default("[]")
+
+  projects      Project[]
+}
+
+model Project {
+  id            String   @id @default(uuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title         String
+  weekStart     DateTime?
+  constraints   String
+  staples       String
+  inventoryUsed String
+  planJson      String
+  mealsCount    Int
+  createdAt     DateTime @default(now())
+  archivedAt    DateTime?
+
+  meals         PlanMeal[]
+  detected      InventoryItemDetected[]
+}
+
+model PlanMeal {
+  id           String   @id @default(uuid())
+  projectId    String
+  project      Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  seq          Int
+  title        String
+  heroKey      String
+  method       String
+  prepMinutes  Int
+  cookMinutes  Int
+  totalMinutes Int
+  servings     Int
+  kcal         Int
+  proteinG     Int
+  carbsG       Int
+  fatG         Int
+  rationale    String?
+  steps        String
+  allergens    String
+  dietFlags    String
+  rawMealJson  String
+
+  ingredients  MealIngredient[]
+}
+
+model MealIngredient {
+  id           String  @id @default(uuid())
+  planMealId   String
+  planMeal     PlanMeal @relation(fields: [planMealId], references: [id], onDelete: Cascade)
+  ingredientId String
+  amount       Decimal
+  unit         String
+  source       String
+  displayName  String
+}
+
+model InventoryItemDetected {
+  id             String   @id @default(uuid())
+  projectId      String
+  project        Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  ingredientId   String
+  form           String?
+  confidence     Decimal
+  sourceCategory String
+  createdAt      DateTime @default(now())
+}
+
+

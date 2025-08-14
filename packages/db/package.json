@@ -1,0 +1,21 @@
+{
+  "name": "@ftm/db",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "prisma": "prisma",
+    "postinstall": "prisma generate",
+    "build": "echo skip db build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.18.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.18.0",
+    "typescript": "^5.5.4"
+  }
+}
+
+

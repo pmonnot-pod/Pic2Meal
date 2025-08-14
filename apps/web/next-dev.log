@@ -1,0 +1,68 @@
+
+> @ftm/web@ dev /Users/patrickmonnot/Cursor Projects/fridge-to-mealprep/apps/web
+> next dev
+
+  ▲ Next.js 14.2.31
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1647ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.1s (1180 modules)
+📊 useLatestPlan: Query state: { isLoading: true, isError: false, error: null, data: undefined }
+ HEAD / 200 in 2282ms
+ ✓ Compiled /capture in 452ms (1194 modules)
+ GET /capture 200 in 554ms
+ ✓ Compiled /all-plans in 210ms (1192 modules)
+ ✓ Compiled /plan/[projectId]/meal/[mealId] in 307ms (1226 modules)
+ ✓ Compiled /api/generate-voiceover in 249ms (779 modules)
+[voiceover-planner] Calling OpenAI for narrative (title=Tuna Salad Wraps)
+[voiceover-planner] Calling OpenAI for narrative (title=Tuna Salad Wraps)
+[voiceover-planner] Generated narrative length=686 chars
+ POST /api/generate-voiceover 200 in 12083ms
+ ✓ Compiled /api/text-to-speech in 110ms (782 modules)
+[voiceover-planner] Generated narrative length=773 chars
+ POST /api/generate-voiceover 200 in 14953ms
+ POST /api/text-to-speech 200 in 7623ms
+ POST /api/text-to-speech 200 in 8984ms
+ ✓ Compiled in 576ms (1233 modules)
+ ✓ Compiled in 993ms (1233 modules)
+ ✓ Compiled in 409ms (1233 modules)
+ ✓ Compiled in 545ms (1233 modules)
+ ✓ Compiled in 748ms (1233 modules)
+ ✓ Compiled in 470ms (1233 modules)
+ ✓ Compiled in 752ms (1233 modules)
+ ✓ Compiled in 493ms (1233 modules)
+ ✓ Compiled in 378ms (1233 modules)
+ ✓ Compiled in 664ms (1233 modules)
+ ✓ Compiled in 311ms (1233 modules)
+ ✓ Compiled in 315ms (1233 modules)
+ ✓ Compiled in 469ms (1233 modules)
+ ✓ Compiled in 376ms (1233 modules)
+ ✓ Compiled /all-plans in 348ms (638 modules)
+ GET /all-plans 200 in 137ms
+ ✓ Compiled in 746ms (1233 modules)
+ ✓ Compiled in 633ms (1241 modules)
+ ✓ Compiled in 936ms (1241 modules)
+ ✓ Compiled in 483ms (1241 modules)
+ ✓ Compiled in 397ms (1241 modules)
+ ✓ Compiled in 967ms (1241 modules)
+ ✓ Compiled in 498ms (1233 modules)
+ ✓ Compiled in 404ms (1233 modules)
+ ✓ Compiled /all-plans in 392ms (638 modules)
+ ✓ Compiled in 545ms (1240 modules)
+ ✓ Compiled in 441ms (1233 modules)
+ ✓ Compiled in 310ms (1233 modules)
+ ✓ Compiled in 578ms (1233 modules)
+ ○ Compiling /api/generate-voiceover ...
+ ✓ Compiled /api/generate-voiceover in 697ms (772 modules)
+[voiceover-planner] Calling OpenAI for narrative (title=Creamy Tomato Soup)
+[voiceover-planner] Calling OpenAI for narrative (title=Creamy Tomato Soup)
+[voiceover-planner] Generated narrative length=657 chars
+ POST /api/generate-voiceover 200 in 15635ms
+ ✓ Compiled /api/text-to-speech in 205ms (775 modules)
+[voiceover-planner] Generated narrative length=652 chars
+ POST /api/generate-voiceover 200 in 16123ms
+ POST /api/text-to-speech 200 in 7176ms
+ POST /api/text-to-speech 200 in 8270ms

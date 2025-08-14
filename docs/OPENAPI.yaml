@@ -1,0 +1,11 @@
+openapi: 3.1.0
+info:
+  title: Fridge to Meal Prep API
+  version: 0.0.1
+paths:
+  /v1/health:
+    get:
+      responses:
+        '200': { description: ok }
+
+

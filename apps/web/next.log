@@ -1,0 +1,6 @@
+
+> @ftm/web@ dev /Users/patrickmonnot/Cursor Projects/fridge-to-mealprep/apps/web
+> next dev --silent
+
+error: unknown option '--silent'
+ ELIFECYCLE  Command failed with exit code 1.

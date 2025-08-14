@@ -1,0 +1,58 @@
+
+> fridge-to-mealprep@0.0.0 dev /Users/patrickmonnot/Cursor Projects/fridge-to-mealprep
+> turbo run dev
+
+turbo 2.5.5
+
+• Packages in scope: @ftm/api, @ftm/contracts, @ftm/db, @ftm/planner, @ftm/vision, @ftm/web
+• Running dev in 6 packages
+• Remote caching disabled
+@ftm/web:dev: cache bypass, force executing 64fcc5b9bd523201
+@ftm/api:dev: cache bypass, force executing b8585f5f93fc6734
+@ftm/api:dev: 
+@ftm/api:dev: > @ftm/api@ dev /Users/patrickmonnot/Cursor Projects/fridge-to-mealprep/apps/api
+@ftm/api:dev: > tsx watch src/server.ts
+@ftm/api:dev: 
+@ftm/web:dev: 
+@ftm/web:dev: > @ftm/web@ dev /Users/patrickmonnot/Cursor Projects/fridge-to-mealprep/apps/web
+@ftm/web:dev: > next dev
+@ftm/web:dev: 
+@ftm/web:dev:   ▲ Next.js 14.2.31
+@ftm/web:dev:   - Local:        http://localhost:3000
+@ftm/web:dev:   - Environments: .env.local
+@ftm/web:dev: 
+@ftm/web:dev:  ✓ Starting...
+@ftm/api:dev: [dotenv@17.2.1] injecting env (4) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+@ftm/api:dev: 🌱 Seeding demo data...
+@ftm/api:dev: ✅ Demo data seeded successfully: { projectId: 'prj_demo', mealsCount: 5, totalMealsInMemory: 5 }
+@ftm/api:dev: {"level":30,"time":1755087860163,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","msg":"Server listening at http://[::1]:4000"}
+@ftm/api:dev: {"level":30,"time":1755087860165,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","msg":"Server listening at http://127.0.0.1:4000"}
+@ftm/web:dev:  ✓ Ready in 1227ms
+@ftm/web:dev:  ○ Compiling / ...
+@ftm/web:dev:  ✓ Compiled / in 4s (1089 modules)
+@ftm/web:dev:  GET / 200 in 4221ms
+@ftm/web:dev:  ○ Compiling /_not-found ...
+@ftm/web:dev:  ✓ Compiled /_not-found in 4.9s (1092 modules)
+@ftm/web:dev:  GET /.well-known/appspecific/com.chrome.devtools.json 404 in 4961ms
+@ftm/web:dev:  GET /icon-192.png 404 in 3431ms
+@ftm/web:dev:  ○ Compiling /all-plans ...
+@ftm/web:dev:  ✓ Compiled /all-plans in 651ms (1116 modules)
+@ftm/api:dev: {"level":30,"time":1755087891038,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","reqId":"req-1","req":{"method":"GET","url":"/v1/projects","hostname":"localhost:4000","remoteAddress":"::1","remotePort":59282},"msg":"incoming request"}
+@ftm/api:dev: {"level":30,"time":1755087891063,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","msg":"GET /v1/projects called"}
+@ftm/api:dev: {"level":30,"time":1755087891064,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","count":1,"msg":"GET /v1/projects returning items"}
+@ftm/api:dev: {"level":30,"time":1755087891077,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","reqId":"req-1","res":{"statusCode":200},"responseTime":32.467584013938904,"msg":"request completed"}
+@ftm/web:dev:  ✓ Compiled /capture in 276ms (1130 modules)
+@ftm/api:dev: {"level":30,"time":1755087892604,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","reqId":"req-2","req":{"method":"GET","url":"/v1/profile","hostname":"localhost:4000","remoteAddress":"::1","remotePort":59282},"msg":"incoming request"}
+@ftm/api:dev: {"level":30,"time":1755087892607,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","msg":"GET /v1/profile called"}
+@ftm/api:dev: {"level":30,"time":1755087892608,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","email":"stub@example.com","msg":"GET /v1/profile returning"}
+@ftm/api:dev: {"level":30,"time":1755087892608,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","reqId":"req-2","res":{"statusCode":200},"responseTime":3.022458016872406,"msg":"request completed"}
+@ftm/web:dev:  ✓ Compiled in 1209ms (1158 modules)
+@ftm/api:dev: {"level":30,"time":1755087949375,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","reqId":"req-3","req":{"method":"GET","url":"/v1/projects/latest","hostname":"localhost:4000","remoteAddress":"::1","remotePort":59727},"msg":"incoming request"}
+@ftm/api:dev: 📋 Latest endpoint called, memory.latest: exists
+@ftm/api:dev: 📤 Returning latest plan: { projectId: 'prj_demo', mealsCount: 5, hasData: true }
+@ftm/api:dev: {"level":30,"time":1755087949390,"pid":46400,"hostname":"Patricks-MacBook-Pro-2.local","reqId":"req-3","res":{"statusCode":200},"responseTime":13.29495894908905,"msg":"request completed"}
+@ftm/web:dev:  ✓ Compiled in 1098ms (1140 modules)
+@ftm/web:dev:  ✓ Compiled /_not-found in 244ms (1129 modules)
+@ftm/web:dev:  GET /_next/static/css/app/layout.css?v=1755087964286 404 in 298ms
+@ftm/web:dev:  ✓ Compiled in 359ms (1116 modules)
+@ftm/web:dev:  GET /_next/static/css/app/layout.css?v=1755088011907 404 in 36ms

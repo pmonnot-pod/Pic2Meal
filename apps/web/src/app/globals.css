@@ -1,0 +1,92 @@
+/* Global styles: Tailwind layers + minimal resets + mobile optimizations */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+body { 
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  /* Removed user-select: none to allow proper text selection and scrolling */
+  overflow-x: hidden; /* Prevent horizontal scrolling */
+  /* Ensure body can scroll properly */
+  min-height: 100vh;
+  position: relative;
+}
+
+html {
+  /* Ensure proper scrolling on mobile */
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  /* Ensure html can scroll */
+  height: 100%;
+  /* Remove overflow-y: auto to allow sticky positioning to work */
+}
+
+/* Ensure main content areas can scroll properly */
+main {
+  /* Remove overflow-y: auto to allow sticky positioning to work */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Fix for iOS Safari scrolling issues */
+* {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile-specific utilities */
+@layer utilities {
+  .touch-manipulation {
+    touch-action: manipulation;
+  }
+  
+  .safe-area-inset-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  
+  .safe-area-inset-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  
+  /* Ensure content can scroll */
+  .scrollable {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Touch-friendly button states */
+@layer components {
+  .btn-touch {
+    @apply transition-all duration-150 ease-in-out;
+    @apply active:scale-95 active:opacity-80;
+    @apply focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+  }
+  
+  .btn-touch:disabled {
+    @apply active:scale-100 active:opacity-50;
+  }
+}
+
+/* Mobile scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+
